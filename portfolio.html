@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LakshPortfolio.com</title>
+    <link rel="stylesheet" href="portfolio.css" />
+    <script
+      src="https://kit.fontawesome.com/209f621028.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="header">
+      <div id="container">
+        <nav>
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#aboutme">About</a></li>
+            <li><a href="#services">Skill Set</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul>
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <div class="header-text">
+      <p>Information Technology Engineer | IT 25 | TSEC | Mumbai | Bengaluru</p>
+      <h1>Hello, I'm <span>Laksh Doshi</span> From <br />Bengaluru, India</h1>
+      <h1> Data Analyst and ML Developer</h1>
+    </div>
+
+    <!--------about me------->
+    <div id="aboutme">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/Laksh2.jpg" />
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p>
+              I am Laksh Doshi. An IT Engineer Graduated in 2025, from Thadomal
+              Shahani Engineering College, Mumbai. I aspire to be a data
+              analyst. I have acquired great knowledge and hands-on project
+              Experience using SQL, Python, Power BI and Microsoft Excel. I also
+              specialize in creating front end of mobile applications and
+              website using Flutter and ReactJS respectively.
+            </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">
+                Skills
+              </p>
+              <p class="tab-links" onclick="opentab('Experience')">
+                Experience
+              </p>
+              <p class="tab-links" onclick="opentab('Education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li>
+                  <span>Programming Languages</span><br />
+                  - Python, javascript, Java, Dart
+                </li>
+                <li>
+                  <span>Analytical Tools for Data Analysis & Visualization</span
+                  ><br />- SQL, Power BI, Microsoft Excel, Python [Pandas,
+                  NumPy, Matplotlib, Seaborn]
+                </li>
+                <li>
+                  <span>Website/Application Developement</span><br />
+                  - Flutter, ReactJS, Firebase, MongoDB
+                </li>
+                <li>
+                  <span>Other Tools</span><br />
+                  - GitHub, WordPress, Canva, Google Analytics.
+                </li>
+                <li>
+                  <span>Soft Skills</span><br />
+                  - Analytical skills, Strong communication, Business
+                  requirement Analysis, Statistics.
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="Experience">
+              <ul>
+                <li>
+                  <span>Freelance Website and Digital Strategy Associate</span
+                  ><br />- The Language Connectors | September 2025 - Present
+                </li>
+                <li>
+                  <span>Website Analytics Intern</span><br />
+                  - The Language Connectors | May 2025 - August 2025
+                </li>
+                <li>
+                  <span>Search Engine Optimization Intern</span><br />
+                  - Erocare Retails Pvt Ltd | Jun 2023 - July 2023
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-contents" id="Education">
+              <ul>
+                <li>
+                  <span>Thadomal Shahani Engineering College</span><br />-
+                  December 2021 - June 2025
+                </li>
+                <li>
+                  <span>Jai Hind College</span><br />- August 2019 - June 2019
+                </li>
+                <li>
+                  <span>St Peter's School</span><br />- April 2021 - April 2019
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-------------services----------->
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Skill Set</h1>
+        <div class="services-list">
+          <div>
+            <!---adding icons to all is left-->
+            <h2>App development</h2>
+            <p>
+              Developing front end of apps using java and dart programming
+              language and creating android and flutter apps.
+            </p>
+            <a href="#">Application Projects</a>
+          </div>
+          <div>
+            <h2>Web Development</h2>
+            <p>
+              Front End Web development using intermediate JavaScript and
+              libraries like ReactJS and frameworks like bootstrap.
+            </p>
+            <a href="#">Web Projects</a>
+          </div>
+          <div>
+            <h2>Data Analytics</h2>
+            <p>
+              Data Scraping using Beautiful Soup and cleaning and Visualization
+              using pandas, NumPy and Matplotlib.
+            </p>
+            <a href="#">Analytics Projects</a>
+          </div>
+          <div>
+            <h2>Digital Marketing</h2>
+            <p>
+              I have great skill in running google ads and meta ads along with
+              content creation and social media management.
+            </p>
+            <a href="#">Marketing Link</a>
+          </div>
+          <div>
+            <h2>Choreography</h2>
+            <p>
+              Experience of choreographing 3 events and teaching personalized 
+              dance sessions to more than 15 students.
+            </p>
+            <a href="#">My Perfromances</a>
+          </div>
+          <div>
+            <h2>Machine Learning</h2>
+            <p>
+              Authored a research paper on the Machine Learning topics. Paper title is 
+              Sneaker Resale price prediction.
+            </p>
+            <a href="#">Email and docs</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!------------Portfolio--------------->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/work-1.png" />
+            <div class="layer">
+              <h3>Social Media Marekting</h3>
+              <p>
+                Created stratergies to boost up Social media handles and
+                increase visisbilty.
+              </p>
+              <a href=""
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-2.png" />
+            <div class="layer">
+              <h3>App developement</h3>
+              <p>
+                Created stratergies to boost up Social media handles and
+                increase visisbilty.
+              </p>
+              <a href=""
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-3.png" />
+            <div class="layer">
+              <h3>Competitive coding</h3>
+              <p>
+                Created stratergies to boost up Social media handles and
+                increase visisbilty.
+              </p>
+              <a href=""
+                ><i class="fa-solid fa-arrow-up-right-from-square"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+      </div>
+    </div>
+
+    <!---------Contact-------------->
+    <div id="contact">
+      <div class="container"></div>
+      <div class="row">
+        <div class="contact-left">
+          <h1 class="sub-title">Contact Me</h1>
+          <p><i class="fa-solid fa-envelope"></i> lakshd1999@gmail.com</p>
+          <p><i class="fa-solid fa-envelope"></i> doshilaksh3002@gmail.com</p>
+          <p><i class="fa-solid fa-phone"></i> 9867900994</p>
+          <div class="social-icons">
+            <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+            <a href=""><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+          <a
+            href="images/Laksh_internship_resume_2023.pdf"
+            download
+            class="btn btn2"
+            >Download Resume</a
+          >
+        </div>
+        <div class="contact-right">
+          <form name="submit-to-google-sheet">
+            <input
+              type="text"
+              name="Name"
+              placeholder="Enter your name"
+              required
+            />
+            <input
+              type="email"
+              name="Email"
+              placeholder="Enter your Email"
+              required
+            />
+            <textarea
+              name="Message"
+              rows="4"
+              placeholder="Enter your message"
+            ></textarea>
+            <button type="submit" class="btn btn2">Submit</button>
+          </form>
+          <span id="Msg"></span>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>Copyright @ Laksh, Made with Sincerity and help</p>
+      </div>
+    </div>
+
+    <script src="portfolio.js"></script>
+  </body>
+</html>
