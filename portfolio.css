@@ -80,7 +80,7 @@ nav .fas {
   text-align: justify;
 }
 .header-text span {
-  color: #ff004f;
+  color: #0ff12a;
 }
 .header-text span::after {
   width: 0;
@@ -101,7 +101,10 @@ nav .fas {
 /* -----------about me----------------*/
 #aboutme {
   padding-top: 100px;
-  margin: 12px 34px;
+  margin-left:34px;
+  margin-right:34px;
+  margin-top: 8px;
+
 }
 .row {
   display: flex;
@@ -114,7 +117,7 @@ nav .fas {
 .about-col-1 img {
   width: 90%;
   border-radius: 35px;
-  height: 80%;
+  height: 100%;
   background-color: grey;
 }
 .about-col-2 {
@@ -171,9 +174,11 @@ nav .fas {
 /*-----------Services------------*/
 .sub-title {
   color: greenyellow;
+  margin-top: 34px;
 }
 #services {
   padding: 10px 70px;
+  margin-top: 35px;
 }
 .services-list {
   display: grid;
@@ -211,6 +216,7 @@ nav .fas {
 #portfolio {
   padding-top: 30px;
   padding-left: 70px;
+  margin-bottom: 100px;
 }
 .work-list {
   display: grid;
@@ -228,12 +234,13 @@ nav .fas {
 .work img {
   width: 100%;
   border-radius: 10px;
+  height: 100%;
   display: block;
   transition: transform 0.5s;
   /* Transition is used to transform any element in a html doc*/
 }
 .work:hover img {
-  transform: scale(1.6);
+  transform: scale(1.2);
 }
 .layer {
   width: 100%;
