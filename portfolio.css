@@ -15,15 +15,17 @@ body {
   padding: 30px;
   padding-left: 350px;
   justify-content: space-between;
-  background-color: rgb(211, 214, 200);
+  background-color: rgb(189, 236, 20);
   font-size: 20px;
   font-weight: 100;
   position: relative;
+  font-weight: bolder;
 }
 nav {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
+
   /* flex-wrap: nowrap|wrap|wrap-reverse|initial|inherit; */
 }
 nav ul li {
@@ -34,10 +36,9 @@ nav ul li {
   margin: 10px 20px;
 }
 nav ul li a {
-  color: rgb(20, 2, 2);
+  color: rgb(32, 31, 31);
   text-decoration: none;
   font-size: 22px;
-  font-weight: bold;
   position: relative;
 }
 nav ul li a:hover::after {
@@ -69,13 +70,14 @@ nav .fas {
 .header-text {
   margin-top: 5%;
   margin-left: 7%;
+  margin-right: 7%;
 }
 .header-text p {
   font-size: 24px;
   text-align: justify;
 }
 .header-text h1 {
-  font-size: 70px;
+  font-size: 66px;
   margin-top: 30px;
   text-align: justify;
 }
@@ -100,7 +102,7 @@ nav .fas {
 
 /* -----------about me----------------*/
 #aboutme {
-  padding-top: 80px;
+  margin-top: 60px;
   margin-left: 34px;
   margin-right: 34px;
 }
@@ -108,14 +110,19 @@ nav .fas {
   display: flex;
   flex-wrap: wrap;
 }
+.intro {
+  line-height: 22px;
+}
 .about-col-1 {
   flex-basis: 40%;
 }
 .about-col-1 img {
   width: 95%;
-  border-radius: 35px;
-  height: 98%;
+  border-radius: 45px;
+  height: auto;
+  max-height: 800px;
   background-color: grey;
+  margin-top: 80px;
 }
 .about-col-2 {
   flex-basis: 60%;
@@ -171,11 +178,12 @@ nav .fas {
 /*-----------Services------------*/
 .sub-title {
   color: greenyellow;
-  margin-top: 34px;
+  margin-top: 15px;
 }
 #services {
   padding: 10px 70px;
   margin-top: 35px;
+  background-color: rgb(45, 32, 32);
 }
 .services-list {
   display: grid;
@@ -211,9 +219,9 @@ nav .fas {
 
 /*----------portfolio-----------*/
 #portfolio {
-  padding-top: 30px;
+  padding-top: 20px;
   padding-left: 70px;
-  margin-bottom: 100px;
+  margin-bottom: 80px;
 }
 .work-list {
   display: grid;
@@ -231,24 +239,24 @@ nav .fas {
 .work img {
   width: 100%;
   border-radius: 10px;
-  height: 100%;
+  height: 80%;
   display: block;
   transition: transform 0.5s;
   /* Transition is used to transform any element in a html doc*/
 }
 .work:hover img {
-  transform: scale(1.2);
+  transform: scale(1);
 }
 .layer {
   width: 100%;
-  height: 0;
+  height: 0px;
   /*if given non zero the heading and paragraph is shown on the images*/
-  background: linear-gradient(rgba(0, 0, 0, 0.4), #a600ff);
+  background: linear-gradient(rgba(0, 0, 0, 0.4), #131213);
   /*Linear Gradient - A combination of two colors in a linear way */
   border-radius: 10px;
   position: absolute;
   left: 60;
-  bottom: 0;
+  bottom: 90px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -263,12 +271,16 @@ nav .fas {
 .layer h3 {
   font-size: 30px;
   font-weight: 500;
-  margin-bottom: 30px;
+  margin-bottom: 1px;
+  margin-top: 50px;
   color: burlywood;
   text-decoration: underline;
 }
-.layer a {
+.layer p {
   margin-top: 20px;
+}
+.layer a {
+  margin-top: 30px;
   color: #ff004f;
   text-decoration: none;
   font-size: 18px;
@@ -313,7 +325,6 @@ nav .fas {
 }
 .contact-right {
   flex-basis: 60%;
-
 }
 .contact-left p {
   margin-top: 30px;
@@ -412,7 +423,6 @@ nav .fa-solid {
     padding-left: 40px;
   }
 }
-/*-----------CSS for Medium Screen-----------*/
 @media only screen and (max-width: 630px) {
   .header-text h1 {
     font-size: 45px;
@@ -442,6 +452,7 @@ nav .fa-solid {
     left: 35px;
     cursor: pointer;
   }
+
   .about-col-1 img {
     width: 100%;
     border-radius: 35px;
@@ -475,28 +486,106 @@ nav .fa-solid {
 }
 /*-----------CSS for Small Screen-----------*/
 @media only screen and (max-width: 430px) {
+  /*---For Navbar---*/
+  #container {
+    height: 40px;
+  }
+
+  /*---Headertext---*/
+  .header-text p {
+    font-size: 15px;
+  }
   .header-text h1 {
-    font-size: 40px;
+    font-size: 20px;
+  }
+  .header-text {
+    margin-left: 7%;
+    margin-right: 7%;
+    margin-top: 7%;
+  }
+
+  /*---About Me Section---*/
+  #aboutme {
+    margin-top: 1px;
+  }
+  #aboutme img {
+    margin-top: 40px;
+    height: 95%;
   }
   .about-col-1,
   .about-col-2 {
     flex-basis: 100%;
   }
-  .about-col-1 {
-    margin-bottom: 30px;
+  .about-col-2 .sub-title {
+    margin-top: 60px;
   }
   .about-col-2 p {
     font-size: 14px;
+    margin-top: 20px;
   }
-  .tab-contents {
-    font-size: 20px;
+  .tab-contents li span {
+    font-size: 18px;
+  }
+  .tab-contents li {
+    font-size: 16px;
+  }
+
+  /*---Services---*/
+  #services{
+    margin-top: 20px;
+    background-color: rgb(45, 32, 32);
+    padding: 10px 16px;
   }
   .services-list h2 {
-    font-size: 20px;
+    font-size: 18px;
+    font-weight: bold;
   }
+  .services-list {
+    grid-gap: 16px;
+    margin: 20px 10px;
+  }
+  .services-list p{
+    font-size: 16px;
+  }
+
+  /*---Projects/Portfolio section---*/
+
+  /*---Contact Section---*/
   form input,
   form textarea {
-    width: 175%;
+    width: 100%;
+    margin: 12px 0;
+    font-size: 16px;
+  }
+  .work img {
+    width: 100%;
+  }
+  .layer {
+    padding: 0 12px;
+  }
+  .layer h3 {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  .btn {
+    padding: 10px 28px;
+    margin: 30px auto;
+  }
+  .contact-left,
+  .contact-right {
+    flex-basis: 100%;
+    margin: 0 0 16px 0;
+  }
+  .sub-title,
+  .sub-title-contact {
+    font-size: 24px;
+  }
+  .sub-title-contact {
+    margin-left: 20px;
+  }
+  #portfolio {
+    padding-left: 16px;
+    margin-bottom: 60px;
   }
   .copyright p {
     font-size: 15px;
