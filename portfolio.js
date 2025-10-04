@@ -3,6 +3,8 @@ var tabcontents = document.getElementsByClassName("tab-contents");
 
 var tablink;
 var tabcontent;
+
+// Function to open a specific tab when chosen
 function opentab(tabname) {
   for (tablink of tablinks) {
     tablink.classList.remove("active-link");
@@ -14,6 +16,7 @@ function opentab(tabname) {
   document.getElementById(tabname).classList.add("active-tab");
 }
 
+// This function is to open and close menu of navbar
 var side = document.getElementById("sidemenu");
 
 function openmenu() {
@@ -23,6 +26,7 @@ function closemenu() {
   side.style.left = "-200px";
 }
 
+// Process to collect data from users
 const scriptURL =
   "https://script.google.com/macros/s/AKfycbwvyc-TiWnyctL_9mx0-6KvYU-RM9vGrbOkdkTmcttI-kgqyzaj1KMaFs80vW8WZEbJtQ/exec";
 const form = document.forms["submit-to-google-sheet"];
