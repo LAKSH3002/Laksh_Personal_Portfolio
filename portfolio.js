@@ -18,17 +18,16 @@ function opentab(tabname) {
 
 // This function is to open and close menu of navbar
 var side = document.getElementById("sidemenu");
-
 function openmenu() {
-  side.style.left = "0px";
+  if (side) side.style.left = "0px";
 }
 function closemenu() {
-  side.style.left = "-200px";
+  if (side) side.style.left = "-200px";
 }
 
 // Process to collect data from users
 const scriptURL =
-  "https://script.google.com/macros/s/AKfycbwvyc-TiWnyctL_9mx0-6KvYU-RM9vGrbOkdkTmcttI-kgqyzaj1KMaFs80vW8WZEbJtQ/exec";
+  "https://script.google.com/macros/s/AKfycbwy1ZmpLyIrUuRmb65ArJR2H33m8hhd4thhXfLZeiLS6PUhDb8tFrBUfxeHbUjP1rO3_g/exec";
 const form = document.forms["submit-to-google-sheet"];
 const msg = document.getElementById("Msg");
 
