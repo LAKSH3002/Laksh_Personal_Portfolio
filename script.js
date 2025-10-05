@@ -27,7 +27,7 @@ function closemenu() {
 
 // Process to collect data from users
 const scriptURL =
-  "https://script.google.com/macros/s/AKfycbxCTWR5EHlJSVBVp1H2kK4P47Aqnh5bFgaGxtN2DoWzhzgoB2PAdgmxYzS6Syyfqfuqgg/exec";
+  "https://script.google.com/macros/s/AKfycbzNh86LdbxOk3nSWbG-WSPpA4quTmMSggXHdkr0vqHgKd71xuXZpL5L_owTO4XvTh-7AA/exec";
 const form = document.forms["submit-to-google-sheet"];
 const msg = document.getElementById("Msg");
 
@@ -35,8 +35,9 @@ form.addEventListener("submit", (e) => {
   e.preventDefault();
   fetch(scriptURL, { method: "POST", body: new FormData(form) })
     .then((response) => {
+      msg.innerHTML = "Message Sent Successfully"
       setTimeout(function(){
-        msg.innerHTML = "Message sent successfully";
+        msg.innerHTML = ""
       },5000)
       form.reset()
     })
