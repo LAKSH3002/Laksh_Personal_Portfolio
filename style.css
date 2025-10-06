@@ -76,6 +76,7 @@ nav .fas {
 .header-text h1 {
   font-size: 66px;
   margin-top: 30px;
+  line-height: 1.4;
 }
 .header-text span {
   color: #0ff12a;
@@ -98,7 +99,7 @@ nav .fas {
 
 /* -----------about me----------------*/
 #aboutme {
-  margin-top: 60px;
+  margin-top: 45px;
   margin-left: 34px;
   margin-right: 34px;
 }
@@ -118,22 +119,23 @@ nav .fas {
   height: auto;
   max-height: 800px;
   background-color: grey;
-  margin-top: 80px;
+  margin-top: 20px;
 }
 .about-col-2 {
   flex-basis: 60%;
+  margin-top: 100px;
 }
 .about-col-2 p {
-  margin-top: 12px;
   font-size: 18px;
+  line-height: 1.3;
 }
 .sub-title {
-  font-size: 50px;
+  font-size: 40px;
   font-weight: 600;
 }
 .tab-titles {
   display: flex;
-  margin: 0px 0 40px;
+  margin: 15px 0 20px;
 }
 .tab-links {
   margin-right: 50px;
@@ -290,21 +292,6 @@ nav .fas {
 .work:hover .layer {
   height: 100%;
 }
-.btn {
-  display: block;
-  margin: 50px auto;
-  width: fit-content;
-  /*fit content - */
-  border: 1px solid red;
-  padding: 14px 50px;
-  border-radius: 6px;
-  text-decoration: none;
-  color: white;
-  transition: background 0.5s;
-}
-.btn:hover {
-  background-color: #ff004f;
-}
 
 /*----------CONTACT---------*/
 .contact-left {
@@ -349,6 +336,21 @@ nav .fas {
     then
     transform: translateY(-5px);
     */
+}
+.btn {
+  display: block;
+  margin: 50px auto;
+  width: fit-content;
+  /*fit content - */
+  border: 1px solid red;
+  padding: 14px 50px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  transition: background 0.5s;
+}
+.btn:hover {
+  background-color: #ff004f;
 }
 .btn.btn2 {
   display: inline-block;
@@ -428,22 +430,22 @@ nav .fa-solid {
   }
   /* Header */
   .header-text {
-    margin-top: 70px;
+    margin-top: 55px;
     margin-left: 6%;
     margin-right: 6%;
   }
   .header-text p {
     font-size: 22px;
+    line-height: 1.3;
   }
   .header-text h1 {
     font-size: 50px;
     margin-top: 20px;
-    line-height: 1.3;
+    line-height: 1.6;
   }
 
   /* About Me */
   #aboutme {
-    margin-top: 80px;
     margin-left: 28px;
     margin-right: 28px;
   }
@@ -453,8 +455,8 @@ nav .fa-solid {
   .about-col-1 img {
     width: 95%;
     border-radius: 40px;
-    margin-top: 70px;
-    height: 85%;
+    margin-top: 40px;
+    height: 80%;
   }
   .about-col-2 {
     flex-basis: 55%;
@@ -597,8 +599,16 @@ nav .fa-solid {
     transform: translateY(-1px);
     color: yellow;
   }
-  .copyright{
+  .copyright {
     color: #842222;
+  }
+  #Msg {
+    color: burlywood;
+    margin-top: -30px;
+    display: block;
+    font-size: 15px;
+    margin-left: 20px;
+    margin-bottom: 10px;
   }
 }
 
@@ -609,28 +619,29 @@ nav .fa-solid {
     justify-items: center;
   }
   nav ul li a {
-    font-size: 22px;
+    font-size: 24px;
     color: #842222;
   }
 
   /* Header */
   .header-text {
-    margin-top: 68px;
+    margin-top: 70px;
     margin-left: 6%;
     margin-right: 6%;
   }
   .header-text p {
     font-size: 22px;
+    line-height: 1.3;
   }
   .header-text h1 {
     font-size: 44px;
     margin-top: 18px;
-    line-height: 1.5;
+    line-height: 1.6;
   }
 
   /* About Me */
   #aboutme {
-    margin-top: 100px;
+    margin-top: 60px;
     margin-left: 26px;
     margin-right: 26px;
   }
@@ -643,15 +654,15 @@ nav .fa-solid {
   .about-col-1 img {
     width: 96%;
     border-radius: 36px;
-    margin-top: 60px;
-    height: 85%;
+    margin-top: 40px;
+    height: 80%;
   }
   .sub-title {
     font-size: 36px;
   }
   .about-col-2 .intro {
     font-size: 14px;
-    line-height: 1.6;
+    line-height: 1.4;
   }
   .tab-titles {
     margin: 8px 0 24px;
@@ -784,8 +795,16 @@ nav .fa-solid {
     transform: translateY(-1px);
     color: yellow;
   }
-  .copyright{
+  .copyright {
     color: #842222;
+  }
+  #Msg {
+    color: burlywood;
+    margin-top: -30px;
+    display: block;
+    font-size: 15px;
+    margin-left: 20px;
+    margin-bottom: 10px;
   }
 }
 
@@ -793,9 +812,10 @@ nav .fa-solid {
   /* Navigation */
   #container {
     padding-left: 22px;
+    justify-items: center;
   }
   nav ul li a {
-    font-size: 15px;
+    font-size: 16px;
     color: #842222;
   }
 
@@ -809,7 +829,7 @@ nav .fa-solid {
     font-size: 16px;
   }
   .header-text h1 {
-    font-size: 36px;
+    font-size: 40px;
     margin-top: 16px;
     line-height: 1.25;
   }
@@ -827,7 +847,7 @@ nav .fa-solid {
     flex-basis: 60%;
   }
   .about-col-1 img {
-    width: 92%;
+    width: 90%;
     border-radius: 32px;
     margin-top: 60px;
     height: 85%;
@@ -964,8 +984,16 @@ nav .fa-solid {
     transform: translateY(-1px);
     color: yellow;
   }
-  .copyright{
+  .copyright {
     color: #842222;
+  }
+  #Msg {
+    color: burlywood;
+    margin-top: -30px;
+    display: block;
+    font-size: 15px;
+    margin-left: 20px;
+    margin-bottom: 10px;
   }
 }
 
@@ -1006,7 +1034,7 @@ nav .fa-solid {
     left: 35px;
     cursor: pointer;
   }
-  #sidemenu{
+  #sidemenu {
     color: rgb(230, 9, 9);
     background-color: aliceblue;
     width: 200px;
@@ -1014,7 +1042,7 @@ nav .fa-solid {
 
   /*---Headertext---*/
   .header-text p {
-    font-size: 17px;
+    font-size: 16px;
   }
   .header-text h1 {
     font-size: 24px;
@@ -1035,24 +1063,31 @@ nav .fa-solid {
     font-size: 24px;
   }
   #aboutme img {
-    margin-top: 40px;
+    margin-top: 20px;
     height: 95%;
+    width: 100%;
   }
   .about-col-1,
   .about-col-2 {
     flex-basis: 100%;
   }
-
-  .about-col-2 p {
+  .about-col-2 .tab-links  {
     font-size: 14px;
-    margin-top: 20px;
+    margin-top: -5px;
+    margin-right: 15px;
+  }
+  .about-col-2 .intro{
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .tab-titles {
+    margin-top: 28px;
   }
   .tab-contents li span {
     font-size: 16px;
   }
   .tab-contents li {
     font-size: 14px;
-    letter-spacing: 1px;
     line-height: 1.4;
   }
 
@@ -1082,6 +1117,7 @@ nav .fa-solid {
   #portfolio {
     padding-left: 16px;
     margin-bottom: 60px;
+    z-index: 0;
   }
   #portfolio .sub-title {
     margin-left: 20px;
@@ -1121,6 +1157,7 @@ nav .fa-solid {
     justify-content: flex-start;
     text-align: center;
     transition: height 0.6s ease;
+    z-index: 2;
     /*Transition - is to change the display once we hover over the image.*/
   }
   .layer h3 {
@@ -1186,5 +1223,13 @@ nav .fa-solid {
   }
   .copyright p {
     font-size: 15px;
+  }
+  #Msg {
+    color: burlywood;
+    margin-top: -30px;
+    display: block;
+    font-size: 15px;
+    margin-left: 20px;
+    margin-bottom: 10px;
   }
 }
