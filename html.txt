@@ -1,0 +1,25 @@
+html: Root element of the HTML document
+head: Container for metadata and resources
+meta: Metadata for charset, viewport, compatibility
+title: Document title shown in browser tab
+link: External resources (favicon, stylesheet)
+script: External JavaScript (Font Awesome kit, site script)
+body: Main content container
+div: Layout and grouping containers
+nav: Site navigation menu
+ul: Unordered list for menu/items
+li: List item within lists
+a: Hyperlinks to sections, external sites, downloads
+i: Icon element (Font Awesome icons)
+p: Paragraph text content
+h1: Primary headings
+h2: Section headings
+h3: Subsection/project titles
+span: Inline text styling and emphasis
+img: Images and thumbnails
+br: Line break within text
+button: Interactive buttons (info, submit)
+form: Contact form wrapper
+input: Text and email input fields
+textarea: Multiline message input
+b: Bold emphasis within text

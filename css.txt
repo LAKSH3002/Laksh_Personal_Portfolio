@@ -1,0 +1,50 @@
+margin: spacing around elements
+padding: inner spacing within elements
+font-family: set global and section fonts
+box-sizing: include border/padding in size calc
+scroll-behavior: smooth in-page navigation
+background: base and gradient backgrounds
+background-color: section backgrounds
+color: text and icon colors
+font-size: typography sizing
+font-weight: emphasize headings/buttons
+line-height: improve text readability
+width: size elements and images
+height: control element/image height
+max-height: limit image height
+border: outline buttons
+border-radius: rounded cards/images/buttons
+display: flex/grid/inline/block layouts
+position: place overlays, nav, pseudo-elements
+top: position mobile nav panel
+left: position mobile nav panel and overlays
+bottom: position underlines/overlays
+z-index: layer overlays and buttons
+overflow: hide overflow in cards/overlays
+text-align: center text in overlays/sections
+text-decoration: links underline/none
+list-style: remove bullets in lists
+cursor: pointer on interactive elements
+transition: animate hovers/height changes
+transform: hover lifts and image scaling
+content: pseudo-element underline bars
+align-items: center items in flex areas
+justify-content: space items in nav/centering
+justify-items: alignment in responsive nav
+flex-wrap: wrap rows responsively
+flex-basis: column widths in about/contact
+flex-direction: column layout in overlays
+grid-template-columns: responsive card grids
+grid-gap: spacing between grid items
+gap: spacing between inline flex items
+text-decoration: underline project links
+outline: remove input focus outline
+background-image (via linear-gradient): overlay gradient
+padding-left: left spacing in containers
+padding-top: spacing inside mobile nav
+margin-top: vertical spacing
+margin-right: horizontal spacing
+margin-left: horizontal spacing
+margin-bottom: vertical spacing
+white-space: prevent wrapping in contact info
+width: fit-content for button sizing

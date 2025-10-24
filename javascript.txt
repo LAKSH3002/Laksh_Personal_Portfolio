@@ -1,0 +1,13 @@
+document.getElementsByClassName: select elements by class name
+element.classList.remove: remove a CSS class from an element
+element.classList.add: add a CSS class to an element
+document.getElementById: get a single element by its id
+Element.addEventListener: attach an event listener to an element
+Event.preventDefault: stop default form submission
+fetch: send HTTP request to Google Apps Script endpoint
+FormData: construct form payload from the form element
+Promise.then: handle successful async response
+Promise.catch: handle errors from async operations
+console.error: log errors to the console
+setTimeout: run code after a delay (clear success message)
+HTMLFormElement.reset: reset form fields to initial values
