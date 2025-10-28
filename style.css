@@ -66,12 +66,9 @@ nav .fas {
   display: none;
 }
 .header-text {
-  margin-top: 3%;
-  margin-left: 7%;
-  margin-right: 7%;
-}
-.header-text p {
-  font-size: 24px;
+  margin-top: 2%;
+  margin-left: 5%;
+  margin-right: 5%;
 }
 .header-text h1 {
   font-size: 62px;
@@ -97,6 +94,8 @@ nav .fas {
   font-size: 24px;
 }
 
+
+
 /* -----------about me----------------*/
 #aboutme {
   margin-top: 45px;
@@ -117,7 +116,7 @@ nav .fas {
   width: 95%;
   border-radius: 45px;
   height: auto;
-  max-height: 800px;
+  max-height: 700px;
   background-color: grey;
   margin-top: 20px;
 }
