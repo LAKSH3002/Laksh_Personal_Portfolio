@@ -116,9 +116,9 @@ nav .fas {
   width: 95%;
   border-radius: 45px;
   height: auto;
-  max-height: 700px;
+  max-height: 450px;
   background-color: grey;
-  margin-top: 20px;
+  margin-top: 40px;
 }
 .about-col-2 {
   flex-basis: 60%;
@@ -236,7 +236,7 @@ nav .fas {
 .work img {
   width: 100%;
   border-radius: 10px;
-  height: 80%;
+  height: 100%;
   display: block;
   transition: transform 0.5s;
   /* Transition is used to transform any element in a html doc*/
@@ -249,47 +249,49 @@ nav .fas {
 }
 .layer {
   width: 100%;
-  height: 0px;
+  height: 0%;
   /*if given non zero the heading and paragraph is shown on the images*/
-  background: linear-gradient(rgba(0, 0, 0, 0.4), #131213);
+  background: linear-gradient(rgba(0, 0, 0, 0.4), #0f0f0f);
   /*Linear Gradient - A combination of two colors in a linear way */
   border-radius: 10px;
   position: absolute;
-  left: 60;
-  bottom: 90px;
+  left: 0;
+  bottom: 0px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 0 20px;
+  justify-content: flex-end;
+  padding: 2px 10px;
   text-align: center;
   font-size: 14px;
   transition: height 0.6s;
   /*Transition - is to change the display once we hover over the image.*/
 }
 .layer h3 {
-  font-size: 30px;
-  font-weight: 500;
-  margin-bottom: 1px;
-  margin-top: 50px;
-  color: burlywood;
+  font-size: 20px;
+  font-weight: bold;
+  color: yellowgreen;
   text-decoration: underline;
 }
 .layer p {
   margin-top: 20px;
+  margin-bottom: 20px;
 }
 .layer a {
-  margin-top: 30px;
   color: #ff004f;
-  text-decoration: none;
-  font-size: 18px;
+  font-size: 2px;
+  justify-content: center;
+  margin-bottom: 20px;
   line-height: 60px;
   background: white;
-  width: 60px;
-  height: 60px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   text-align: center;
+}
+.layer i{
+  font-size: 20px;
 }
 .work:hover .layer {
   height: 100%;
@@ -455,10 +457,10 @@ nav .fa-solid {
     flex-basis: 45%;
   }
   .about-col-1 img {
-    width: 95%;
+    width: 75%;
     border-radius: 40px;
     margin-top: 40px;
-    height: 80%;
+    height: 40%;
   }
   .about-col-2 {
     flex-basis: 55%;
