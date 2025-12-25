@@ -1105,7 +1105,7 @@ nav .fa-solid {
   }
   #aboutme img {
     margin-top: 20px;
-    height: 95%;
+    height: 90%;
     width: 100%;
   }
   .about-col-1,
@@ -1118,7 +1118,7 @@ nav .fa-solid {
     margin-right: 15px;
   }
   .about-col-2 .intro {
-    font-size: 15px;
+    font-size: 20px;
     line-height: 1.4;
   }
   .tab-titles {
@@ -1128,7 +1128,6 @@ nav .fa-solid {
     font-size: 16px;
   }
   .tab-contents li {
-    font-size: 14px;
     line-height: 1.4;
   }
 
@@ -1232,10 +1231,11 @@ nav .fa-solid {
   }
   .layer a {
     font-size: 12px;
-    width: 20px; /* overall button width */
-    height: 20px; /* overall button height */
+    width: 40px; /* overall button width */
+    height: 40px; /* overall button height */
     text-decoration: none;
     display: flex;
+    font-size: 10px;
     align-items: center;
     justify-content: center;
     margin-top: 10px;
