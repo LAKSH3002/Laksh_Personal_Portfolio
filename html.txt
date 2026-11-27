@@ -23,3 +23,17 @@ form: Contact form wrapper
 input: Text and email input fields
 textarea: Multiline message input
 b: Bold emphasis within text
+
+I am Laksh Doshi, an IT Engineering graduate from Thadomal Shahani
+Engineering College, Mumbai, class of 2025. I aspire to build a
+career as a Data Analyst and have gained strong hands-on experience
+with SQL, Python, Power BI, and Microsoft Excel. Additionally, I
+have expertise in developing front-end interfaces for mobile
+applications using Flutter and websites using ReactJS.
+
+Hello All, I am Laksh Doshi, A software Engineer working in HCL Technologies.
+I am working with cloudera data products and providing version upgrades to 
+consumers, fixing code patches, and analysing a set of essential data for the 
+KYC team. I have pursued my graduation from Thadomal Shahani Engineering College, 
+Mumbai University. I am an ambivert by nature and I love to play dance, and play
+sports like cricket and table tennis.
