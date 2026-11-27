@@ -6,6 +6,7 @@
   border: 2px solid #842222;
   box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
 }
+This is a new file
 * {
   margin: 0;
   padding: 0;
