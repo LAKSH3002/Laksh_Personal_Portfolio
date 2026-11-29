@@ -147,81 +147,125 @@ nav .fas {
   box-shadow: 0 0 15px rgba(173, 255, 47, 0.3);
 }
 
-/* -----------about me----------------*/
-#aboutme {
-  margin-top: 45px;
-  margin-left: 34px;
-  margin-right: 34px;
+/*All Sections*/
+/* ---------- Common (desktop only) ---------- */
+#aboutme,
+#services,
+#portfolio,
+#contact {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 50px 2%;
+  scroll-margin-top: 70px;
+  color: #e5e5e5;
+  border-top: 1px solid rgba(173, 255, 47, 0.15);
 }
-.row {
-  display: flex;
-  flex-wrap: wrap;
+#aboutme *,
+#services *,
+#portfolio *,
+#contact * {
+  box-sizing: border-box;
 }
-.intro {
-  line-height: 22px;
-}
-.about-col-1 {
-  flex-basis: 40%;
-}
-.about-col-1 img {
-  width: 95%;
-  border-radius: 45px;
-  height: auto;
-  max-height: 450px;
-  background-color: grey;
-  margin-top: 40px;
-}
-.about-col-2 {
-  flex-basis: 60%;
-  margin-top: 100px;
-}
-.about-col-2 p {
-  font-size: 18px;
-  line-height: 1.3;
+#services,
+#contact {
+  background: #2a2829;
 }
 .sub-title {
-  font-size: 40px;
-  font-weight: 600;
+  margin: 0 0 40px;
+  font-size: 42px;
+  color: #adff2f;
+}
+.sub-title::before {
+  content: "> ";
+  font-family: "JetBrains Mono", Consolas, monospace;
+}
+
+/* ---------- About ---------- */
+.about-row {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 60px;
+  align-items: start;
+}
+.about-col-1 img {
+  display: block;
+  width: 100%;
+  max-height: 620px;
+  object-fit: cover;
+  border: 1px solid rgba(173, 255, 47, 0.4);
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(173, 255, 47, 0.12);
+}
+#aboutme .intro {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.7;
 }
 .tab-titles {
   display: flex;
-  margin: 15px 0 20px;
+  gap: 36px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #4a4748;
 }
 .tab-links {
-  margin-right: 50px;
-  font-size: 18px;
-  font-weight: 500;
-  cursor: pointer;
   position: relative;
-  color: rgb(189, 189, 215);
+  margin: 0;
+  padding-bottom: 12px;
+  font: 18px "JetBrains Mono", Consolas, monospace;
+  color: #bbb;
+  cursor: pointer;
 }
 .tab-links::after {
   content: "";
-  width: 0;
-  height: 4px;
-  background: #ff004f;
   position: absolute;
   left: 0;
-  bottom: -8px;
-  transition: 0.5s;
+  bottom: -1px;
+  width: 0;
+  height: 3px;
+  background: #adff2f;
+  transition: width 0.3s;
+}
+.tab-links:hover,
+.tab-links.active-link {
+  color: #adff2f;
 }
 .tab-links.active-link::after {
   width: 100%;
-}
-.tab-contents ul li {
-  list-style: none;
-  margin: 15px 0;
-  line-height: 1.3;
-}
-.tab-contents span {
-  color: #1beb6b;
-  font-size: 22px;
 }
 .tab-contents {
   display: none;
 }
 .tab-contents.active-tab {
   display: block;
+}
+.tab-contents ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+}
+.tab-contents li {
+  list-style: none;
+  padding: 18px;
+  line-height: 1.6;
+  background: #252324;
+  border: 1px solid #4a4748;
+  border-left: 3px solid #adff2f;
+  border-radius: 8px;
+}
+.tab-contents li.wide {
+  grid-column: 1 / -1;
+}
+.tab-contents span {
+  display: block;
+  margin-bottom: 6px;
+  font: bold 16px "JetBrains Mono", Consolas, monospace;
+  color: #adff2f;
+}
+.tab-contents small {
+  font-size: 14px;
+  color: #999;
 }
 
 /*-----------Services------------*/

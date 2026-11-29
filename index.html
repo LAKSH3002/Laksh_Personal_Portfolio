@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -13,114 +13,119 @@
     ></script>
   </head>
   <body>
-  <div class="header">
-  <nav>
-    <ul id="sidemenu">
-      <li><a href="#header">Home</a></li>
-      <li><a href="#aboutme">About</a></li>
-      <li><a href="#services">Skill Set</a></li>
-      <li><a href="#portfolio">Portfolio</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-  </div>
+    <div class="header">
+      <nav>
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#aboutme">About</a></li>
+          <li><a href="#services">Skill Set</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
 
-<div class="header-text" id="header">
-  <h1>Hello, I am <span>Laksh Doshi</span>. Software Engineer at HCL Technologies!</h1>
-  <p>Information Technology Engineer</p>
-  <p>Dancer / Choreographer</p>
-  <p>Search Engine Optimization Analyst</p>
-</div>
+    <div class="header-text" id="header">
+      <h1>
+        Hello, I am <span>Laksh Doshi</span>. Software Engineer at HCL
+        Technologies!
+      </h1>
+      <p>Information Technology Engineer</p>
+      <p>Dancer / Choreographer</p>
+      <p>Search Engine Optimization Analyst</p>
+    </div>
 
     <!--------about me------->
     <div id="aboutme">
-      <div class="container">
-        <div class="row">
-          <div class="about-col-1">
-            <h1 class="sub-title">About Laksh</h1>
-            <img src="images/Laksh.jpg" />
-          </div>
-          <div class="about-col-2">
-            <p class="intro">
-              I am Laksh Doshi, an IT Engineering graduate from Thadomal Shahani
-              Engineering College, Mumbai, class of 2025. I aspire to build a
-              career as a Data Analyst and have gained strong hands-on
-              experience with SQL, Python, Power BI, and Microsoft Excel.
-              Additionally, I have expertise in developing front-end interfaces
-              for mobile applications using Flutter and websites using ReactJS.
+      <h1 class="sub-title">About Laksh</h1>
+      <div class="about-row">
+        <div class="about-col-1">
+          <img src="images/Laksh3.jpeg" alt="Laksh Doshi" />
+        </div>
+        <div class="about-col-2">
+          <p class="intro">
+            Hello All, I am Laksh Doshi, A software Engineer working in HCL
+            Technologies. I am working with cloudera data products and providing
+            version upgrades to consumers, fixing code patches, and analysing a
+            set of essential data for the KYC team. I have pursued my graduation
+            from Thadomal Shahani Engineering College, Mumbai University. I am
+            an ambivert by nature and I love to play dance, and play sports like
+            cricket and table tennis.
+          </p>
+
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="opentab('skills')">
+              Skills
             </p>
+            <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+            <p class="tab-links" onclick="opentab('Education')">Education</p>
+          </div>
 
-            <div class="tab-titles">
-              <p class="tab-links active-link" onclick="opentab('skills')">
-                Skills
-              </p>
-              <p class="tab-links" onclick="opentab('Experience')">
-                Experience
-              </p>
-              <p class="tab-links" onclick="opentab('Education')">Education</p>
-            </div>
+          <div class="tab-contents active-tab" id="skills">
+            <ul>
+              <li>
+                <span>Programming Languages</span>
+                Python, JavaScript, Java, Dart, SQL, PL/SQL
+              </li>
+              <li>
+                <span>Analytical Tools for Data Analysis</span>
+                SQL, Power BI, Microsoft Excel, Python [Pandas, NumPy,
+                Matplotlib, Seaborn]
+              </li>
+              <li>
+                <span>Website / Application Development</span>
+                Flutter, ReactJS, Firebase, MongoDB, GitHub
+              </li>
+              <li>
+                <span>Other Tools</span>
+                WordPress, Canva, Google Analytics, Microsoft Clarity
+              </li>
+              <li class="wide">
+                <span>Soft Skills</span>
+                Analytical skills, Strong communication, Business Requirement
+                Analysis, Statistics
+              </li>
+            </ul>
+          </div>
 
-            <div class="tab-contents active-tab" id="skills">
-              <ul>
-                <li>
-                  <span>Programming Languages</span><br />
-                  > Python, Javascript, Java, Dart.
-                </li>
-                <li>
-                  <span>Analytical Tools for Data Analysis</span><br />> PL/SQL,
-                  Power BI, Microsoft Excel, Python [Pandas, NumPy, Matplotlib,
-                  Seaborn]
-                </li>
-                <li>
-                  <span>Website / Application Developement</span><br />
-                  > Flutter, ReactJS, Firebase, MongoDB, GitHub.
-                </li>
-                <li>
-                  <span>Other Tools</span><br />
-                  > WordPress, Canva, Google Analytics, Microsoft Clarity
-                </li>
-                <li>
-                  <span>Soft Skills</span><br />
-                  > Analytical skills, Strong communication, Business
-                  requirement Analysis, Statistics.
-                </li>
-              </ul>
-            </div>
+          <div class="tab-contents" id="Experience">
+            <ul>
+              <li class="wide">
+                <span>Freelance Website and Digital Strategy Associate</span>
+                The Language Connectors<br />
+                <small>September 2025 - Present</small>
+              </li>
+              <li class="wide">
+                <span>Website Analytics Intern</span>
+                The Language Connectors<br />
+                <small>May 2025 - August 2025</small>
+              </li>
+              <li class="wide">
+                <span>Search Engine Optimization Intern</span>
+                Erocare Retails Pvt Ltd<br />
+                <small>June 2023 - July 2023</small>
+              </li>
+            </ul>
+          </div>
 
-            <div class="tab-contents" id="Experience">
-              <ul>
-                <li>
-                  <span>Freelance SEO Analyst</span
-                  ><br />> The Language Connectors <br />> September 2025 -
-                  Present
-                </li>
-                <li>
-                  <span>Website Analytics Intern</span><br />
-                  > The Language Connectors <br />> May 2025 - August 2025
-                </li>
-                <li>
-                  <span>Search Engine Optimization Intern</span><br />
-                  > Erocare Retails Pvt Ltd <br />> Jun 2023 - July 2023
-                </li>
-              </ul>
-            </div>
-
-            <div class="tab-contents" id="Education">
-              <ul>
-                <li>
-                  <span>Thadomal Shahani Engineering College</span><br />> BE in
-                  Information Technology <br />> December 2021 - June 2025
-                </li>
-                <li>
-                  <span>Jai Hind College</span><br />> Higher Secondary
-                  Examination <br />> August 2019 - June 2019
-                </li>
-                <li>
-                  <span>St Peter's School</span><br />> ICSE Board Examination
-                  <br />> April 2012 - April 2019
-                </li>
-              </ul>
-            </div>
+          <div class="tab-contents" id="Education">
+            <ul>
+              <li class="wide">
+                <span>Thadomal Shahani Engineering College</span>
+                BE in Information Technology<br />
+                <small>December 2021 - June 2025</small>
+              </li>
+              <li class="wide">
+                <span>Jai Hind College</span>
+                Higher Secondary Examination<br />
+                <small>August 2019 - June 2019</small>
+              </li>
+              <li class="wide">
+                <span>St Peter's School</span>
+                ICSE Board Examination<br />
+                <small>April 2012 - April 2019</small>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
@@ -149,12 +154,10 @@
           <div>
             <h2>Artificial Intelligence</h2>
             <p>
-              Researching about Agentic AI and Developed
-              a legal assistant using RAG-based legal chatbot enabling article
-              explanations.
+              Researching about Agentic AI and Developed a legal assistant using
+              RAG-based legal chatbot enabling article explanations.
             </p>
-            <a
-              href="https://github.com/LAKSH3002/LawLense"
+            <a href="https://github.com/LAKSH3002/LawLense"
               >RAG Based Legal Assistant Repository</a
             >
           </div>
@@ -181,7 +184,7 @@
               >Application Projects</a
             >
           </div>
-        
+
           <div>
             <h2>Digital Marketing</h2>
             <p>
@@ -272,10 +275,11 @@
             <div class="layer">
               <h3>LawLense - AI Legal Assistant</h3>
               <p>
-                Built a legal research system by web scraping 2,400+ constitutional articles and case results from Indian 
-                Kanoon using Python and Beautiful Soup. 
-                Developed a RAG-based legal chatbot using Sentence Transformers for embeddings, enabling article 
-                explanations and case summarization. 
+                Built a legal research system by web scraping 2,400+
+                constitutional articles and case results from Indian Kanoon
+                using Python and Beautiful Soup. Developed a RAG-based legal
+                chatbot using Sentence Transformers for embeddings, enabling
+                article explanations and case summarization.
               </p>
               <a href="https://github.com/LAKSH3002/LawLense"
                 ><i class="fa-solid fa-arrow-up-right-from-square"></i
