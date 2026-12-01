@@ -327,6 +327,7 @@ nav .fas {
 }
 .work {
   border-radius: 10px;
+  height: 350px;
   position: relative;
   overflow: hidden;
 }
