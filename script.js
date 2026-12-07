@@ -16,14 +16,20 @@ function opentab(tabname) {
   document.getElementById(tabname).classList.add("active-tab");
 }
 
-// This function is to open and close menu of navbar
+// Open and close the mobile menu
 var side = document.getElementById("sidemenu");
+
 function openmenu() {
-  if (side) side.style.left = "0px";
+  if (side) side.classList.add("open");
 }
 function closemenu() {
-  if (side) side.style.left = "-200px";
+  if (side) side.classList.remove("open");
 }
+
+// Close the menu after tapping a link
+document.querySelectorAll("#sidemenu a").forEach(function (link) {
+  link.addEventListener("click", closemenu);
+});
 
 // Process to collect data from users
 const scriptURL =
