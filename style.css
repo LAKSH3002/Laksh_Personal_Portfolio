@@ -528,7 +528,7 @@ nav .fa-solid {
 }
 
 /* ========== TABLET: 881px to 1030px ========== */
-@media (min-width: 500px) and (max-width: 1030px) {
+@media (min-width: 881px) and (max-width: 1030px) {
   /* ---------- Navbar ---------- */
   nav ul {
     gap: 32px;
@@ -645,440 +645,281 @@ nav .fa-solid {
   }
 }
 
-@media only screen and (min-width: 740px) and (max-width: 880px) {
-  /* Navigation */
-  #container {
-    padding-left: 24px;
-    justify-items: center;
+/* ========== TABLET: 741px to 880px ========== */
+@media (min-width: 741px) and (max-width: 880px) {
+  /* Navbar */
+  nav ul {
+    gap: 26px;
   }
   nav ul li a {
-    font-size: 24px;
-    color: #842222;
+    font-size: 17px;
   }
 
-  /* Header */
+  /* Hero */
   .header-text {
-    margin-top: 70px;
-    margin-left: 6%;
-    margin-right: 6%;
-  }
-  .header-text p {
-    font-size: 22px;
-    line-height: 1.3;
+    padding: 40px 24px;
+    min-height: 80vh;
   }
   .header-text h1 {
-    font-size: 44px;
-    margin-top: 18px;
-    line-height: 1.6;
+    font-size: 38px;
   }
-
-  /* About Me */
-  #aboutme {
-    margin-top: 60px;
-    margin-left: 26px;
-    margin-right: 26px;
-  }
-  .about-col-1 {
-    flex-basis: 44%;
-  }
-  .about-col-2 {
-    flex-basis: 56%;
-  }
-  .about-col-1 img {
-    width: 96%;
-    border-radius: 36px;
-    margin-top: 40px;
-    height: 80%;
-  }
-  .sub-title {
-    font-size: 36px;
-  }
-  .about-col-2 .intro {
+  .header-text p {
     font-size: 14px;
-    line-height: 1.4;
-  }
-  .tab-titles {
-    margin: 8px 0 24px;
-  }
-  .tab-links {
-    margin-right: 26px;
-    font-size: 16px;
-  }
-  .tab-contents li {
-    font-size: 12px;
-    line-height: 1.3;
-  }
-  .tab-contents span {
-    font-size: 15px;
+    padding: 8px 12px;
   }
 
-  /* Services */
-  #services {
-    padding: 10px 36px;
-    margin-top: 32px;
-  }
-  .services-list {
-    grid-gap: 22px;
-    margin: 22px 16px;
-  }
-  .services-list h2 {
-    font-size: 20px;
-    font-weight: bold;
-  }
-  .services-list p {
-    font-size: 13.8px;
-  }
-  .services-list div a {
-    font-size: 12px;
-  }
-
-  /* Portfolio */
-  #portfolio {
-    padding-left: 36px;
-  }
-  .work-list {
-    margin-top: 36px;
-    margin-right: 26px;
-    margin-bottom: 32px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    grid-gap: 30px;
-  }
-
-  .work img {
-    width: 100%;
-    height: 100%;
-    transition: transform 0.5s;
-  }
-  .work:hover img {
-    transform: scale(1.2);
-  }
-  .info-btn {
-    position: absolute;
-    bottom: 10px;
-    left: 10px;
-    background: rgba(0, 0, 0, 0.6);
-    color: #fff;
-    border: none;
-    border-radius: 50%;
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 3;
-    transition: background 0.3s ease;
-  }
-  .layer {
-    width: 100%;
-    height: 0%;
-    /*if given non zero the heading and paragraph is shown on the images*/
-    background: linear-gradient(rgba(0, 0, 0, 0.4), #131213);
-    /*Linear Gradient - A combination of two colors in a linear way */
-    left: 0;
-    bottom: 0;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    align-items: center;
-    justify-content: flex-start;
-    text-align: center;
-    transition: height 0.6s ease;
-    /*Transition - is to change the display once we hover over the image.*/
-  }
-  .layer h3 {
-    color: burlywood;
-    text-decoration: underline;
-    font-size: 15px;
-    margin-top: 15px;
-    margin-bottom: 5px;
-  }
-  .layer p {
-    margin-top: 8px;
-    font-size: 11px;
-    line-height: 1.2;
-  }
-  .layer a {
-    font-size: 12px;
-    width: 30px; /* overall button width */
-    height: 30px; /* overall button height */
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10px;
-  }
-  .work:hover .layer {
-    height: 100%;
-  }
-
-  /* Contact */
+  /* Shared */
+  #aboutme,
+  #services,
+  #portfolio,
   #contact {
-    margin-top: 80px;
-  }
-  .sub-title-contact {
-    font-size: 36px;
-    margin-left: 44px;
-  }
-  .contact-left {
-    flex-basis: 34%;
-    margin-left: 44px;
-    margin-top: 10px;
-  }
-  .contact-right {
-    flex-basis: 56%;
-    margin-top: 22px;
-  }
-  .contact-left p {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 15px;
-  }
-  form input,
-  form textarea {
-    width: 95%;
-    font-size: 16px;
-  }
-  form .btn2:hover {
-    transform: translateY(-1px);
-    color: yellow;
-  }
-  .copyright {
-    color: #842222;
-  }
-  #Msg {
-    color: burlywood;
-    margin-top: -30px;
-    display: block;
-    font-size: 15px;
-    margin-left: 20px;
-    margin-bottom: 10px;
-  }
-}
-
-@media only screen and (min-width: 551px) and (max-width: 739.33px) {
-  /* Navigation */
-  #container {
-    padding-left: 22px;
-    justify-items: center;
-  }
-  nav ul li a {
-    font-size: 16px;
-    color: #842222;
-  }
-
-  /* Header */
-  .header-text {
-    margin-top: 60px;
-    margin-left: 6%;
-    margin-right: 6%;
-  }
-  .header-text p {
-    font-size: 16px;
-  }
-  .header-text h1 {
-    font-size: 40px;
-    margin-top: 16px;
-    line-height: 1.25;
-  }
-
-  /* About Me */
-  #aboutme {
-    margin-top: 60px;
-    margin-left: 22px;
-    margin-right: 22px;
-  }
-  .about-col-1 {
-    flex-basis: 40%;
-  }
-  .about-col-2 {
-    flex-basis: 60%;
-  }
-  .about-col-1 img {
-    width: 90%;
-    border-radius: 32px;
-    margin-top: 60px;
-    height: 85%;
+    padding: 50px 5%;
   }
   .sub-title {
     font-size: 32px;
+    margin-bottom: 26px;
   }
-  .about-col-2 .intro {
-    font-size: 14px;
+
+  /* About: photo above text */
+  .about-row,
+  #aboutme .row {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .about-col-1 {
+    display: block;
+  }
+  .about-col-1 img {
+    display: block;
+    width: 50%;
+    height: auto;
+    min-height: 0;
+    max-height: 420px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: top;
+  }
+  #aboutme .intro,
+  .about-col-2 p {
+    font-size: 16px;
     line-height: 1.6;
   }
   .tab-links {
-    font-size: 15px;
-    margin-right: 20px;
+    font-size: 16px;
+  }
+  .tab-contents ul {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
   }
   .tab-contents li {
-    font-size: 14px;
-    line-height: 1.3;
-  }
-  .tab-contents span {
-    font-size: 15px;
+    padding: 14px;
   }
 
-  /* Services */
-  #services {
-    padding: 10px 24px;
-    margin-top: 24px;
-  }
+  /* Skill Set */
   .services-list {
-    grid-gap: 20px;
-    margin: 20px 12px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
   }
-  .services-list h2 {
-    font-size: 18px;
+  .service {
+    padding: 22px;
   }
-  .services-list p {
-    font-size: 14px;
-  }
-  .services-list div a {
-    font-size: 12px;
+  .service h2 {
+    font-size: 21px;
   }
 
   /* Portfolio */
-  #portfolio {
-    padding-left: 24px;
-    margin-bottom: 40px;
-  }
   .work-list {
-    margin-top: 36px;
-    margin-right: 26px;
-    margin-bottom: 32px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
-    grid-gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 30px 0;
   }
-
-  .work img {
-    width: 100%;
-    height: 100%;
-    transition: transform 0.5s;
+  .work {
+    height: 320px;
   }
-  .work:hover img {
-    transform: scale(1.2);
-  }
-  .info-btn {
-    position: absolute;
-    bottom: 10px;
-    left: 10px;
-    background: rgba(0, 0, 0, 0.6);
-    color: #fff;
-    border: none;
-    border-radius: 50%;
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 3;
-    transition: background 0.3s ease;
-  }
-  .layer {
-    width: 100%;
-    height: 0%;
-    /*if given non zero the heading and paragraph is shown on the images*/
-    background: linear-gradient(rgba(0, 0, 0, 0.4), #131213);
-    /*Linear Gradient - A combination of two colors in a linear way */
-    left: 0;
-    bottom: 0;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    align-items: center;
-    justify-content: flex-start;
-    text-align: center;
-    transition: height 0.6s ease;
-    /*Transition - is to change the display once we hover over the image.*/
+  .work:last-child {
+    grid-column: 1 / -1;
   }
   .layer h3 {
-    color: burlywood;
-    text-decoration: underline;
-    font-size: 15px;
-    margin-top: 15px;
-    margin-bottom: 5px;
+    font-size: 17px;
   }
   .layer p {
-    margin-top: 8px;
-    font-size: 11px;
-    line-height: 1.2;
-  }
-  .layer a {
-    font-size: 12px;
-    width: 30px; /* overall button width */
-    height: 30px; /* overall button height */
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10px;
-  }
-  .work:hover .layer {
-    height: 100%;
+    margin: 10px 0;
+    font-size: 13px;
+    line-height: 1.5;
   }
 
   /* Contact */
-  .sub-title-contact {
-    font-size: 30px;
-    margin-left: 24px;
+  .contact-row,
+  #contact .row {
+    grid-template-columns: 1fr 1.3fr;
+    gap: 28px;
   }
-  .row .contact-left {
-    margin-left: 26px;
+  .contact-card {
+    font-size: 12px;
+    padding: 12px;
+    overflow-wrap: anywhere;
   }
-  .contact-right {
-    margin-left: 10px;
-  }
-  .contact-left p {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 14px;
-  }
-  form input,
-  form textarea {
-    width: 140%;
-    font-size: 16px;
-  }
-  .contact-right .btn.btn2 {
-    margin-top: 35px;
-  }
-  form .btn2:hover {
-    transform: translateY(-1px);
-    color: yellow;
-  }
-  .copyright {
-    color: #842222;
-  }
-  #Msg {
-    color: burlywood;
-    margin-top: -30px;
-    display: block;
+  #contact input,
+  #contact textarea {
+    padding: 14px;
     font-size: 15px;
-    margin-left: 20px;
-    margin-bottom: 10px;
+  }
+  .btn2 {
+    padding: 12px 32px;
+    font-size: 15px;
   }
 }
 
-/*-----------CSS for Small Screen-----------*/
-@media only screen and (max-width: 550px) {
-  /*---For Navbar---*/
-  #container {
-    padding-left: 20px;
-    background-color: rgb(189, 236, 20);
-    font-size: 20px;
-    font-weight: 100;
-    position: sticky;
-    font-weight: bolder;
-    color: #842222;
+/* ========== LARGE PHONE: 551px to 740px ========== */
+@media (min-width: 551px) and (max-width: 740px) {
+  html {
+    scroll-padding-top: 100px;
   }
-  nav .fas {
+
+  /* Navbar: links wrap onto two lines if needed */
+  nav {
+    height: auto;
+    padding: 14px 12px;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 22px;
+  }
+  nav ul li a {
+    font-size: 16px;
+  }
+
+  /* Hero */
+  .header-text {
+    padding: 36px 20px;
+    min-height: 75vh;
+  }
+  .header-text h1 {
+    font-size: 32px;
+  }
+  .header-text p {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  /* Shared */
+  #aboutme,
+  #services,
+  #portfolio,
+  #contact {
+    padding: 44px 5%;
+    scroll-margin-top: 100px;
+  }
+  .sub-title {
+    font-size: 28px;
+    margin-bottom: 22px;
+  }
+
+  /* About */
+  .about-row,
+  #aboutme .row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .about-col-1 {
     display: block;
-    font-size: 25px;
+  }
+  .about-col-1 img {
+    display: block;
+    width: 60%;
+    height: auto;
+    min-height: 0;
+    max-height: 400px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: top;
+  }
+  #aboutme .intro,
+  .about-col-2 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .tab-titles {
+    gap: 20px;
+  }
+  .tab-links {
+    font-size: 15px;
+  }
+  .tab-contents ul {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .tab-contents li {
+    padding: 14px;
+  }
+
+  /* Skill Set */
+  .services-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .service {
+    padding: 20px;
+  }
+  .service h2 {
+    font-size: 20px;
+  }
+  .service p {
+    font-size: 14px;
+  }
+
+  /* Portfolio: one card per row */
+  .work-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 24px 0;
+  }
+  .work {
+    height: 340px;
+  }
+  .work:last-child {
+    grid-column: auto;
+  }
+  .layer h3 {
+    font-size: 17px;
+  }
+  .layer p {
+    margin: 10px 0;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  /* Contact: stacked */
+  .contact-row,
+  #contact .row {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .contact-card {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  #contact input,
+  #contact textarea {
+    padding: 14px;
+    font-size: 15px;
+  }
+  .copyright {
+    font-size: 13px;
+  }
+}
+
+/* ========== PHONE: up to 550px ========== */
+@media only screen and (max-width: 550px) {
+  html {
+    scroll-padding-top: 100px;
+  }
+
+  /* Navbar */
+  nav {
+    height: auto;
+    padding: 12px 8px;
   }
   nav {
     height: 64px;
@@ -1093,256 +934,148 @@ nav .fa-solid {
     cursor: pointer;
   }
   nav ul {
-    position: fixed;
-    top: 0;
-    right: -280px;
-    width: 260px;
-    height: 100vh;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 26px;
-    padding: 80px 28px 28px;
-    background: #252324;
-    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.5);
-    transition: right 0.4s;
-    z-index: 200;
-  } 
-  nav ul li {
-    display: block;
-    margin: 25px 35px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
   }
-    nav ul.open { right: 0; }
-  nav ul li a { font-size: 20px; }
-  nav ul .fas {
-    position: absolute;
-    top: 25px;
-    left: 35px;
-    cursor: pointer;
-  }
-    nav .menu-close {
-    display: block;
-    position: absolute;
-    top: 22px;
-    right: 24px;
-    font-size: 26px;
-    color: #adff2f;
-    cursor: pointer;
-  }
-  #sidemenu {
-    color: rgb(230, 9, 9);
-    background-color: rgb(30, 30, 31);
-    width: 200px;
+  nav ul li a {
+    font-size: 14px;
   }
 
-  /*---Headertext---*/
-  .header-text p {
-    font-size: 16px;
+  /* Hero */
+  .header-text {
+    padding: 30px 16px;
+    min-height: 70vh;
   }
   .header-text h1 {
-    font-size: 23px;
-    line-height: 1.4;
+    font-size: 26px;
+    line-height: 1.35;
   }
-  .header-text {
-    margin-left: 7%;
-    margin-right: 7%;
-    margin-top: 7%;
+  .header-text p {
+    font-size: 13px;
+    padding: 7px 10px;
   }
 
-  /*---About Me Section---*/
-  #aboutme {
-    margin-top: 1px;
+  /* Shared */
+  #aboutme,
+  #services,
+  #portfolio,
+  #contact {
+    padding: 40px 18px;
+    scroll-margin-top: 100px;
   }
-  #aboutme .sub-title {
-    margin-top: 50px;
+  .sub-title {
     font-size: 24px;
+    margin-bottom: 20px;
   }
-  #aboutme img {
-    margin-top: 20px;
-    height: 90%;
-    width: 100%;
+
+  /* About */
+  .about-row,
+  #aboutme .row {
+    grid-template-columns: 1fr;
+    gap: 20px;
   }
-  .about-col-1,
-  .about-col-2 {
-    flex-basis: 100%;
+  .about-col-1 {
+    display: block;
   }
-  .about-col-2 .tab-links {
-    font-size: 14px;
-    margin-top: -5px;
-    margin-right: 15px;
+  .about-col-1 img {
+    display: block;
+    width: 85%;
+    height: auto;
+    min-height: 0;
+    max-height: 380px;
+    margin: 0 auto;
+    object-fit: cover;
+    object-position: top;
   }
-  .about-col-2 .intro {
-    font-size: 20px;
-    line-height: 1.4;
+  #aboutme .intro,
+  .about-col-2 p {
+    font-size: 15px;
+    line-height: 1.6;
   }
   .tab-titles {
-    margin-top: 28px;
+    gap: 16px;
   }
-  .tab-contents li span {
-    font-size: 16px;
+  .tab-links {
+    font-size: 14px;
+  }
+  .tab-contents ul {
+    grid-template-columns: 1fr;
+    gap: 10px;
   }
   .tab-contents li {
-    line-height: 1.4;
+    padding: 12px;
+  }
+  .tab-contents span {
+    font-size: 15px;
   }
 
-  /*---Services---*/
-  #services {
-    margin-top: 20px;
-    background-color: rgb(45, 32, 32);
-    padding: 10px 16px;
-  }
-  #services .sub-title {
-    margin-left: 20px;
-    font-size: 24px;
-  }
-  .services-list h2 {
-    font-size: 18px;
-    font-weight: bold;
-  }
+  /* Skill Set */
   .services-list {
-    grid-gap: 16px;
-    margin: 20px 10px;
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
-  .services-list p {
-    font-size: 16px;
+  .service {
+    padding: 20px;
+  }
+  .service h2 {
+    font-size: 20px;
+  }
+  .service p {
+    font-size: 14px;
   }
 
-  /*---Projects/Portfolio section---*/
-  #portfolio {
-    padding-left: 16px;
-    margin-bottom: 60px;
-    z-index: 0;
-  }
-  #portfolio .sub-title {
-    margin-left: 20px;
-    margin-right: 10px;
-    font-size: 24px;
-    margin-top: 0px;
-    margin-bottom: 30px;
-  }
+  /* Portfolio */
   .work-list {
-    align-content: center;
-    margin-left: 20px;
-    height: 680px;
-    margin-top: 0px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin: 20px 0;
   }
-  .work img {
-    width: 100%;
-    height: 100%;
-    display: block;
-    transition: transform 0.5s;
+  .work {
+    height: 400px;
   }
-  .work:hover img {
-    transform: scale(1.2);
-  }
-  .info-btn {
-    position: absolute;
-    bottom: 10px;
-    left: 10px;
-    background: rgba(0, 0, 0, 0.6);
-    color: #fff;
-    border: none;
-    border-radius: 50%;
-    width: 32px;
-    height: 32px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    z-index: 3;
-    transition: background 0.3s ease;
+  .work:last-child {
+    grid-column: auto;
   }
   .layer {
-    width: 100%;
-    height: 0%;
-    /*if given non zero the heading and paragraph is shown on the images*/
-    background: linear-gradient(rgba(0, 0, 0, 0.4), #131213);
-    /*Linear Gradient - A combination of two colors in a linear way */
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    display: flex;
-    flex-direction: column;
-    overflow: hidden;
-    align-items: center;
-    justify-content: flex-start;
-    text-align: center;
-    transition: height 0.6s ease;
-    z-index: 2;
-    /*Transition - is to change the display once we hover over the image.*/
+    padding: 2px 12px;
   }
   .layer h3 {
-    color: burlywood;
-    text-decoration: underline;
-    font-size: 20px;
-    margin-top: 15px;
-    margin-bottom: 5px;
-  }
-  .layer p {
-    margin-top: 8px;
-    font-size: 10px;
-    line-height: 1.3;
-  }
-  .layer a {
-    font-size: 12px;
-    width: 40px; /* overall button width */
-    height: 40px; /* overall button height */
-    text-decoration: none;
-    display: flex;
-    font-size: 10px;
-    align-items: center;
-    justify-content: center;
-    margin-top: 10px;
-  }
-  .work:hover .layer {
-    height: 100%;
-  }
-
-  /*---Contact Section---*/
-  .sub-title-contact {
-    font-size: 24px;
-    margin-left: 24px;
-  }
-  .row .contact-left {
-    margin-left: 30px;
-    margin-top: 0px;
-  }
-  .contact-left p {
-    display: flex;
-    font-size: 15px;
-    gap: 10px; /* or margin-right on the icon */
-    white-space: nowrap;
-  }
-  .contact-right {
-    margin-left: 10px;
-    font-size: 24px;
-  }
-  form input,
-  form textarea {
-    width: 140%;
     font-size: 16px;
   }
-  .contact-left .btn.btn2 {
-    margin-top: 30px;
-    font-size: 14px;
+  .layer p {
+    margin: 8px 0;
+    font-size: 12.5px;
+    line-height: 1.5;
   }
-  .contact-right .btn.btn2 {
-    font-size: 14px;
+
+  /* Contact */
+  .contact-row,
+  #contact .row {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
-  form .btn2:hover {
-    transform: translateY(-1px);
-    color: yellow;
+  .contact-card {
+    font-size: 13px;
+    padding: 14px;
+    overflow-wrap: anywhere;
   }
-  .copyright p {
+  #contact input,
+  #contact textarea {
+    padding: 14px;
     font-size: 15px;
   }
-  #Msg {
-    color: burlywood;
-    margin-top: -30px;
+  .btn2 {
     display: block;
-    font-size: 15px;
-    margin-left: 20px;
-    margin-bottom: 10px;
+    width: 100%;
+    text-align: center;
+    padding: 13px;
+  }
+  .social-icons a {
+    font-size: 30px;
+  }
+  .copyright {
+    font-size: 12px;
+    padding: 12px 8px;
   }
 }
