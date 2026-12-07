@@ -86,6 +86,11 @@ nav .fas {
   display: none;
 }
 
+nav .menu-btn,
+nav .menu-close {
+  display: none;
+}
+
 /* Hero */
 .header-text {
   display: flex;
@@ -557,24 +562,30 @@ nav .fa-solid {
   }
 
   /* ---------- About ---------- */
-  .about-row { align-items: stretch; }
+  .about-row {
+    align-items: stretch;
+  }
 
-.about-col-1 { display: flex; }
+  .about-col-1 {
+    display: flex;
+  }
 
-.about-col-1 img {
-  width: 110%;
-  height: 100%;
-  min-height: 520px;
-  max-height: none;
-  object-fit: cover;
-  object-position: top;
-}
+  .about-col-1 img {
+    width: 110%;
+    height: 100%;
+    min-height: 520px;
+    max-height: none;
+    object-fit: cover;
+    object-position: top;
+  }
 
-.tab-contents ul {
-  grid-template-columns: 1fr 1fr;   /* cards side by side, so the column is shorter */
-  gap: 12px;
-}
-.tab-contents li { padding: 14px; }
+  .tab-contents ul {
+    grid-template-columns: 1fr 1fr; /* cards side by side, so the column is shorter */
+    gap: 12px;
+  }
+  .tab-contents li {
+    padding: 14px;
+  }
 
   /* ---------- Skill Set ---------- */
   .services-list {
@@ -1069,30 +1080,59 @@ nav .fa-solid {
     display: block;
     font-size: 25px;
   }
+  nav {
+    height: 64px;
+    padding: 0 20px;
+    justify-content: flex-end;
+  }
+
+  nav .menu-btn {
+    display: block;
+    font-size: 26px;
+    color: #adff2f;
+    cursor: pointer;
+  }
   nav ul {
-    background: #ff004f;
     position: fixed;
     top: 0;
-    left: -200px; /* off-canvas by default */
-    width: 150px;
+    right: -280px;
+    width: 260px;
     height: 100vh;
-    padding-top: 50px;
-    z-index: 2;
-    transition: left 0.5s;
-  }
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 26px;
+    padding: 80px 28px 28px;
+    background: #252324;
+    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.5);
+    transition: right 0.4s;
+    z-index: 200;
+  } 
   nav ul li {
     display: block;
     margin: 25px 35px;
   }
+    nav ul.open { right: 0; }
+  nav ul li a { font-size: 20px; }
   nav ul .fas {
     position: absolute;
     top: 25px;
     left: 35px;
     cursor: pointer;
   }
+    nav .menu-close {
+    display: block;
+    position: absolute;
+    top: 22px;
+    right: 24px;
+    font-size: 26px;
+    color: #adff2f;
+    cursor: pointer;
+  }
   #sidemenu {
     color: rgb(230, 9, 9);
-    background-color: aliceblue;
+    background-color: rgb(30, 30, 31);
     width: 200px;
   }
 
