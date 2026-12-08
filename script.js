@@ -17,14 +17,19 @@ function opentab(tabname) {
 }
 
 // This function is to open and close menu of navbar
-// The function is to open the menu when the user clicks on the menu icon and close it when the user clicks on the close icon
 var side = document.getElementById("sidemenu");
+
 function openmenu() {
-  if (side) side.style.left = "0px";
+  if (side) side.classList.add("open");
 }
 function closemenu() {
-  if (side) side.style.left = "-200px";
+  if (side) side.classList.remove("open");
 }
+
+// Close the menu after tapping a link
+document.querySelectorAll("#sidemenu a").forEach(function (link) {
+  link.addEventListener("click", closemenu);
+});
 
 // Process to collect data from users
 // This function is to send the data to the Google Sheet using Google Apps Script
