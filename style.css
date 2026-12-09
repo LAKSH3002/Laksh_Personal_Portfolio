@@ -945,10 +945,10 @@ nav .fa-solid {
   /* Hero */
   .header-text {
     padding: 30px 16px;
-    min-height: 70vh;
+    min-height: 85vh;
   }
   .header-text h1 {
-    font-size: 26px;
+    font-size: 24px;
     line-height: 1.35;
   }
   .header-text p {
@@ -961,7 +961,7 @@ nav .fa-solid {
   #services,
   #portfolio,
   #contact {
-    padding: 40px 18px;
+    padding: 30px 18px;
     scroll-margin-top: 100px;
   }
   .sub-title {
@@ -980,10 +980,10 @@ nav .fa-solid {
   }
   .about-col-1 img {
     display: block;
-    width: 85%;
+    width: 95%;
     height: auto;
     min-height: 0;
-    max-height: 380px;
+    max-height: 360px;
     margin: 0 auto;
     object-fit: cover;
     object-position: top;
@@ -1014,15 +1014,6 @@ nav .fa-solid {
   .services-list {
     grid-template-columns: 1fr;
     gap: 16px;
-  }
-  .service {
-    padding: 20px;
-  }
-  .service h2 {
-    font-size: 20px;
-  }
-  .service p {
-    font-size: 14px;
   }
 
   /* Portfolio */
