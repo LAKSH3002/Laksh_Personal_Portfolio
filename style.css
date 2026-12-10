@@ -1015,6 +1015,13 @@ nav .fa-solid {
     grid-template-columns: 1fr;
     gap: 16px;
   }
+  .services-list h2 {
+    font-size: 18px;
+    font-weight: 800;
+  }
+  .services-list p {
+    font-size: 14px;
+  }
 
   /* Portfolio */
   .work-list {
